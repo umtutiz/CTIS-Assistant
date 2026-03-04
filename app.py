@@ -6,7 +6,7 @@ import glob
 from pypdf import PdfReader 
 
 # --- API KEY ---
-API_KEY = "AIzaSyDFO1--Yqxh_D2Y1Nn0w5JM7GG9UO4z1-8" 
+API_KEY = "API_KEY" 
 
 # --- AYARLAR ---
 genai.configure(api_key=API_KEY)
